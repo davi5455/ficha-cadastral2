@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ficha Cadastral - RH</title>
+<style>
+  body { font-family: Arial, sans-serif; background: #eef2f5; margin: 0; padding: 0; }
+  header { background: #004aad; color: #fff; text-align: center; padding: 20px; }
+  header img { max-height: 80px; margin-bottom: 10px; }
+  form { max-width: 850px; margin: 30px auto; background: #fff; padding: 25px; border-radius: 12px; box-shadow: 0 2px 12px rgba(0,0,0,0.1); }
+  h3 { color: #004aad; border-bottom: 1px solid #ddd; padding-bottom: 5px; margin-top: 25px; }
+  label { display: block; font-weight: bold; margin-top: 12px; }
+  input, select, textarea { width: 100%; padding: 10px; margin-top: 5px; border: 1px solid #ccc; border-radius: 6px; font-size: 14px; }
+  textarea { resize: vertical; }
+  button { background: #004aad; color: #fff; padding: 12px 25px; border: none; border-radius: 6px; margin-top: 20px; cursor: pointer; font-size: 16px; width: 100%; }
+  button:hover { background: #00337a; }
+</style>
+</head>
+<body>
+<header>
+  <img src="https://via.placeholder.com/250x80?text=LOGO+EMPRESA" alt="Logo da Empresa">
+  <h1>Ficha Cadastral de Admissão - RH</h1>
+</header>
+<form>
+  <h3>1. Dados Pessoais</h3>
+  <label>Nome Completo:</label><input type="text" required>
+  <label>Data de Nascimento:</label><input type="date" required>
+  <label>Idade:</label><input type="number">
+  <label>Sexo:</label><select><option>Masculino</option><option>Feminino</option><option>Outro</option></select>
+  <label>Estado Civil:</label><input type="text">
+  <label>Nome do Cônjuge:</label><input type="text">
+  <label>Número de Filhos e Idades:</label><input type="text">
+  <label>Nacionalidade:</label><input type="text">
+  <label>Naturalidade:</label><input type="text">
+  <label>Endereço:</label><input type="text">
+  <label>Bairro:</label><input type="text">
+  <label>Cidade:</label><input type="text">
+  <label>Estado:</label><input type="text">
+  <label>CEP:</label><input type="text">
+  <label>Telefone Residencial:</label><input type="tel">
+  <label>Telefone Celular:</label><input type="tel">
+  <label>E-mail:</label><input type="email">
+
+  <h3>2. Documentação</h3>
+  <label>CPF:</label><input type="text">
+  <label>RG:</label><input type="text">
+  <label>Título de Eleitor:</label><input type="text">
+  <label>Carteira de Trabalho:</label><input type="text">
+  <label>PIS/PASEP:</label><input type="text">
+  <label>CNH:</label><input type="text">
+  <label>Certificado de Reservista:</label><input type="text">
+  <label>Número do SUS:</label><input type="text">
+
+  <h3>3. Formação Acadêmica</h3>
+  <label>Nível de Escolaridade:</label><input type="text">
+  <label>Instituição de Ensino:</label><input type="text">
+  <label>Curso:</label><input type="text">
+  <label>Ano de Conclusão:</label><input type="text">
+  <label>Cursos Complementares:</label><textarea></textarea>
+
+  <h3>4. Experiência Profissional</h3>
+  <label>Última Empresa:</label><input type="text">
+  <label>Cargo Ocupado:</label><input type="text">
+  <label>Período de Atuação:</label><input type="text">
+  <label>Principais Atividades:</label><textarea></textarea>
+  <label>Motivo da Saída:</label><input type="text">
+  <label>Referências Profissionais:</label><textarea></textarea>
+
+  <h3>5. Saúde</h3>
+  <label>Doenças Crônicas:</label><input type="text">
+  <label>Uso Contínuo de Medicamentos:</label><input type="text">
+  <label>Já Sofreu Acidente de Trabalho?</label><input type="text">
+  <label>Restrições Físicas:</label><input type="text">
+  <label>Vacinas em Dia?</label><input type="text">
+
+  <h3>6. Outras Informações</h3>
+  <label>Disponibilidade para Viagens?</label><input type="text">
+  <label>Disponibilidade para Mudança?</label><input type="text">
+  <label>Possui Veículo Próprio?</label><input type="text">
+  <label>Conta Bancária:</label><input type="text">
+  <label>Contato de Emergência:</label><input type="text">
+  <label>Parentes na Empresa?</label><input type="text">
+  <label>Pretensão Salarial:</label><input type="text">
+  <label>Como soube da vaga?</label><input type="text">
+  <label>Informações Adicionais:</label><textarea></textarea>
+
+  <button type="submit">Enviar</button>
+</form>
+</body>
+</html>
